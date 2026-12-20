@@ -1,6 +1,6 @@
 cask "uniotp" do
-  version "1.0.0"
-  sha256 "cc43b47b490f46d75faf6d0a54265c627d9099fd33d9b3ac4c9cd3a6eb5c877c"
+  version "1.0.1"
+  sha256 "e7ccf1e055461b45d5015f9ca2bcf76ef3cd279a48ee98e37324a5229ae48d7f"
 
   url "https://github.com/aodjo/UniOTP/releases/download/v#{version}/UniOTP-macOS.zip"
   name "UniOTP"
