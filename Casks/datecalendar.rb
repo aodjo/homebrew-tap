@@ -1,6 +1,6 @@
 cask "datecalendar" do
-  version "1.0.1"
-  sha256 "70d1c22872346f2a3e377e2db24c439bd353d0ca36f3ee0dc95202dcf00e930e"
+  version "1.0.2"
+  sha256 "5bb5c66318fe492b34bda1a93e890bbaa76afe16bcda5efdab04762bfa7d302d"
 
   url "https://github.com/aodjo/dateCalendar/releases/download/v#{version}/DateCalendar-macOS.zip"
   name "DateCalendar"
